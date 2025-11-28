@@ -1,0 +1,34 @@
+.app {
+  text-align: center;
+  font-family: Arial;
+  padding: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 200px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px;
+  margin-left: 10px;
+  border-radius: 5px;
+  background-color: #ffcb05;
+  border: none;
+  cursor: pointer;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  width: 300px;
+  margin: 20px auto;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.card img {
+  width: 150px;
+}
